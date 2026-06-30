@@ -1,16 +1,104 @@
-# React + Vite
+# 🛡️ Deadline Guardian AI
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An AI-powered smart productivity assistant that helps users manage deadlines, analyze task risks, and receive AI-generated rescue plans before deadlines are missed.
 
-Currently, two official plugins are available:
+## 🚀 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+https://deadline-guardian-ai-ten.vercel.app
 
-## React Compiler
+## 📂 GitHub Repository
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+https://github.com/Karthickraja-123/deadline-guardian-ai
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## ✨ Features
+
+- 🤖 AI Task Risk Analysis using Google Gemini
+- 🚨 SOS Rescue Mode with AI-generated recovery plans
+- 🛡️ Guardian Productivity Score
+- 🔔 Due Task Alerts
+- 🎤 Voice Task Input
+- 🌙 Dark / Light Mode
+- 🔐 Firebase Authentication
+- ☁️ Firestore Database
+- 📱 Responsive Design
+
+---
+
+## 🛠️ Tech Stack
+
+- React.js
+- Vite
+- Firebase Authentication
+- Cloud Firestore
+- Google Gemini AI
+- Tailwind CSS
+- Vercel
+
+---
+
+## 📷 Screenshots
+
+- Dashboard
+- AI Risk Analysis
+- SOS Rescue Mode
+- Task Management
+
+---
+
+## ⚙️ Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Karthickraja-123/deadline-guardian-ai.git
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Create a `.env` file:
+
+```env
+VITE_GEMINI_API_KEY=YOUR_API_KEY
+```
+
+Start the project:
+
+```bash
+npm run dev
+```
+
+Build for production:
+
+```bash
+npm run build
+```
+
+---
+
+## 📌 Future Improvements
+
+- AI Task Prioritization
+- Calendar Integration
+- Email Notifications
+- Team Collaboration
+- Analytics Dashboard
+
+---
+
+## 👨‍💻 Developer
+
+**Karthick Raja R**
+
+B.Tech – Artificial Intelligence and Data Science
+
+---
+
+## 📄 License
+
+This project was developed for the Vibe2Ship Hackathon.
